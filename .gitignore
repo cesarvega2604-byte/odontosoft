@@ -1,0 +1,53 @@
+# Entornos y secretos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Bases de datos y respaldos locales
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+*.bak
+database/local/
+backups/
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/dist-desktop/
+consultorio-app/node_modules/
+consultorio-app/.expo/
+.expo/
+
+# IDE / sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs y temporales
+*.log
+*.tmp
+*.swp
