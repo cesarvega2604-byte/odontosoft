@@ -99,8 +99,10 @@ def new_session(db, user, channel):
 
 def cookie_options(request):
     local_http = request.url.scheme == "http" and request.url.hostname in {"localhost", "127.0.0.1", "::1"}
+    cross_site = PRODUCTION and not DESKTOP_MODE
     return {
-        "httponly": True, "secure": PRODUCTION or not local_http, "samesite": "strict",
+        "httponly": True, "secure": PRODUCTION or not local_http,
+        "samesite": "none" if cross_site else "strict",
         "path": "/api" if DESKTOP_MODE else "/",
     }
 
